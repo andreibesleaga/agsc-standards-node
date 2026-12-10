@@ -75,7 +75,7 @@ agrees, and run it in that visitor's browser; the guide then answers from passag
 
 The files are written after a build by `tools/agentify-node.mjs` of the
 [site repository](https://github.com/andreibesleaga/AgenticSystemCore.com), cloned beside
-this one. `agsc build` removes the blocks the tool adds to `www/_headers` and `www/_redirects`,
+this one. `agsc build` removes the blocks the tool adds to `www/_headers` and `www/_redirects`, as it does with the sustainability block,
 so run it again after every build; `--check` says whether the files are current and writes
 nothing. The network's address is a name, so the block in `_redirects` sends a person who opens
 it to the home page, and sends `/favicon.ico` to `/favicon.svg`, which the tool writes when the
@@ -99,6 +99,9 @@ node ../AgenticSystemCore.com/tools/agentify-node.mjs . --name standards_map --l
 [CONTRIBUTING.md](CONTRIBUTING.md) says how to propose a card or a correction. The maintainer
 merges every change, rebuilds `www/` and commits it on its own. The host serves the committed
 `www/` on every push to `main` (project root directory `www`, no build command).
+
+The signed monthly sustainability report at `/.well-known/sustainability-data` comes from the operator's own
+tool, not from the build: it is placed again after each build, and the gate does not compare it.
 
 ## Licences
 

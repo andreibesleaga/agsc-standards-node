@@ -139,6 +139,13 @@
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
+# /.well-known/sustainability-data (draft-besleaga-sustainability-wellknown): the signed monthly report.
+# Added by ~/work/sustainability-monthly after each build; the site build does not emit it.
+/.well-known/sustainability-data
+  Content-Type: application/sustainability-data+json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
 # agents/: the published agent network (tools/agentify-node.mjs); other sites' browsers read these files.
 /agents/agent-manifest.json
   Access-Control-Allow-Origin: *
