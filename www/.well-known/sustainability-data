@@ -1,0 +1,33 @@
+{
+  "updated": "2027-01-01T00:00:00Z",
+  "capabilities": "basic",
+  "provider": "Andrei N. Besleaga (https://andreibesleaga.com)",
+  "measurement-method": "third-party-modeled",
+  "methodology-uri": "https://andreibesleaga.com/sustainability-methodology.html",
+  "period": {
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z"
+  },
+  "target": "standards.agenticsystemcore.com",
+  "target-type": "origin",
+  "energy-consumption": 0.06,
+  "energy-unit": "kWh",
+  "carbon-footprint": 29.6,
+  "carbon-unit": "gCO2e",
+  "carbon-accounting": "location-based",
+  "sci-score": 0.001142,
+  "functional-unit": "per-request",
+  "carbon-intensity-gCO2e-per-kWh": 494,
+  "scope-1": 0,
+  "scope-2": 0,
+  "scope-3": 29.6,
+  "estimated-annual-emissions-kgCO2e": 0.356,
+  "disclosure-uri": "https://andreibesleaga.com/disclosures.html",
+  "extensions": {
+    "https://andreibesleaga.com/sustainability/extensions/transferred-bytes": {
+      "data-transferred-gb": 0.2,
+      "requests": 25909
+    }
+  },
+  "signed": "eyJhbGciOiJFZDI1NTE5IiwiY3R5Ijoic3VzdGFpbmFiaWxpdHktZGF0YStqc29uIiwiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoibkRCVlBqemxaZmJFUlBvcXRtR2NiY05nUV9ubDluXzZxQ056eVZWOGhWVSJ9fQ.eyJ1cGRhdGVkIjoiMjAyNy0wMS0wMVQwMDowMDowMFoiLCJjYXBhYmlsaXRpZXMiOiJiYXNpYyIsInByb3ZpZGVyIjoiQW5kcmVpIE4uIEJlc2xlYWdhIChodHRwczovL2FuZHJlaWJlc2xlYWdhLmNvbSkiLCJtZWFzdXJlbWVudC1tZXRob2QiOiJ0aGlyZC1wYXJ0eS1tb2RlbGVkIiwibWV0aG9kb2xvZ3ktdXJpIjoiaHR0cHM6Ly9hbmRyZWliZXNsZWFnYS5jb20vc3VzdGFpbmFiaWxpdHktbWV0aG9kb2xvZ3kuaHRtbCIsInBlcmlvZCI6eyJzdGFydCI6IjIwMjYtMTItMDFUMDA6MDA6MDBaIiwiZW5kIjoiMjAyNy0wMS0wMVQwMDowMDowMFoifSwidGFyZ2V0Ijoic3RhbmRhcmRzLmFnZW50aWNzeXN0ZW1jb3JlLmNvbSIsInRhcmdldC10eXBlIjoib3JpZ2luIiwiZW5lcmd5LWNvbnN1bXB0aW9uIjowLjA2LCJlbmVyZ3ktdW5pdCI6ImtXaCIsImNhcmJvbi1mb290cHJpbnQiOjI5LjYsImNhcmJvbi11bml0IjoiZ0NPMmUiLCJjYXJib24tYWNjb3VudGluZyI6ImxvY2F0aW9uLWJhc2VkIiwic2NpLXNjb3JlIjowLjAwMTE0MiwiZnVuY3Rpb25hbC11bml0IjoicGVyLXJlcXVlc3QiLCJjYXJib24taW50ZW5zaXR5LWdDTzJlLXBlci1rV2giOjQ5NCwic2NvcGUtMSI6MCwic2NvcGUtMiI6MCwic2NvcGUtMyI6MjkuNiwiZXN0aW1hdGVkLWFubnVhbC1lbWlzc2lvbnMta2dDTzJlIjowLjM1NiwiZGlzY2xvc3VyZS11cmkiOiJodHRwczovL2FuZHJlaWJlc2xlYWdhLmNvbS9kaXNjbG9zdXJlcy5odG1sIiwiZXh0ZW5zaW9ucyI6eyJodHRwczovL2FuZHJlaWJlc2xlYWdhLmNvbS9zdXN0YWluYWJpbGl0eS9leHRlbnNpb25zL3RyYW5zZmVycmVkLWJ5dGVzIjp7ImRhdGEtdHJhbnNmZXJyZWQtZ2IiOjAuMiwicmVxdWVzdHMiOjI1OTA5fX19.vM8qyCmKDI1UUVeu820FE6UW2DUT6BAMhA-MQbWrDRhbDmXm8niE7GT60aI8bJrAuNG_VDV-4YNiY1oQAmRyAw"
+}
